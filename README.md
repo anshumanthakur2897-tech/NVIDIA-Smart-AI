@@ -38,6 +38,46 @@ git clone https://github.com/anshumanthakur2897-tech/NVIDIA-Smart-AI.git
 cd NVIDIA-Smart-AI
 pip install -r requirements.txt
 
+
+## 🔑 API Configuration
+
+This project requires an NVIDIA API key.
+
+### 1. Get your API key
+Generate an API key from the NVIDIA API platform.
+
+### 2. Configure API Key
+
+**Linux / macOS / Termux (Bash):**
+```bash
+export NVIDIA_API_KEY="your_actual_api_key"
+```
+
+**Windows PowerShell:**
+```powershell
+$env:NVIDIA_API_KEY="your_actual_api_key"
+```
+
+**Windows CMD:**
+```cmd
+set NVIDIA_API_KEY=your_actual_api_key
+```
+
+### 3. Install Dependencies
+```bash
+pip install requests
+```
+
+### 4. Run the Application
+```bash
+python nvidia-ai-smart.py
+```
+
+### Security
+- Never hardcode your API key.
+- Never upload your API key to GitHub.
+- Keep your API key private.
+
 🔑 API Configuration
 
 Set your NVIDIA API key:
