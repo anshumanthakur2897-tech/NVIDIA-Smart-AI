@@ -25,6 +25,10 @@ NVIDIA Smart AI is a terminal-based assistant designed to make Linux command-lin
 - Meta Llama 3.1 70B Instruct
 - Requests
 - Linux / Termux
+  
+Model Compatibility
+
+This project is primarily designed to run Meta Llama 3.1 70B Instruct through the NVIDIA API. Although the code can support other compatible models, it has been specifically developed and configured with Meta Llama 3.1 in mind.
 
 📋 Requirements
 
